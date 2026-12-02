@@ -14,7 +14,7 @@ Anyone is free to raise issues or suggest new improvements to the protocol using
 - V3.1.0: Non-breaking, backward-compatible changes,
 - V4.0.0 (Currently not planned): Breaking changes, which would mean reworking structures or variable names.
 
-When creating pull requests, please create them against the *development* branch. The *main* branch contains the latest published version of VDA 5050 (currently version 3.0.0).
+When creating pull requests, please create them against the *development* branch. The *main* branch contains the latest published version of VDA 5050 (currently version 3.0.1).
 
 ## Roadmap
 
