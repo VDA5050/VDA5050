@@ -217,7 +217,7 @@
                                     "type": "object",
                                     "required": [
                                         "x",
-                                        "y",
+                                        "y"
                                     ],
                                     "properties": {
                                         "x": {
